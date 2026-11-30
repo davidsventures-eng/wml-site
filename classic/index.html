@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wonderfully Made Labs ? Find Him. Be with Him. Serve Him.</title>
+  <style>
+    :root {
+      --bg: #FCF8F2;
+      --ink: #23344a;
+      --navy: #2B4F72;
+      --gold: #C8922A;
+      --card: #ffffff;
+      --border: #dfd6c7;
+      --muted: #526377;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .safety-banner {
+      background: var(--ink);
+      color: var(--bg);
+      padding: 0.65rem 1rem;
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    .safety-banner a { color: #f7d996; font-weight: 600; }
+    .pillar-nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+    }
+    .pillar-nav-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .brand-link {
+      font-weight: 800;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .nav-pill {
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--navy);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+    }
+    .nav-pill.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.75rem 1.25rem 2.5rem;
+    }
+    h1 { color: var(--navy); font-size: 1.75rem; line-height: 1.25; margin: 0.25rem 0 0.75rem; }
+    h2 { color: var(--navy); font-size: 1.2rem; margin: 1.5rem 0 0.5rem; }
+    p { margin: 0.6rem 0; }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+    .step-card, .pack-link {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0.75rem 0;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .pack-link:hover { border-color: var(--navy); }
+    .pack-title { font-weight: 700; color: var(--navy); display: block; font-size: 1.05rem; }
+    .pack-sub { font-size: 0.92rem; color: var(--muted); display: block; margin-top: 0.15rem; }
+    blockquote {
+      border-left: 3px solid var(--gold);
+      margin: 0.85rem 0;
+      padding: 0.25rem 0 0.25rem 1rem;
+      font-style: italic;
+      color: var(--ink);
+    }
+    .cite { font-size: 0.88rem; color: var(--muted); margin-top: -0.4rem; margin-bottom: 0.85rem; }
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1.1rem;
+      margin: 0.85rem 0;
+    }
+    summary {
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 0.4rem;
+    }
+    .btn-outline {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--navy);
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 0.4rem;
+    }
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin: 1rem 0;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+</style>
+</head>
+<body>
+  <div class="safety-banner">If you are in danger or crisis, call <strong>911</strong>, or call or text <strong>988</strong> (US) any time, day or night.</div>
+  <nav class="pillar-nav" aria-label="Primary Pillars">
+    <div class="pillar-nav-inner">
+      <a class="brand-link" href="/">Wonderfully Made Labs</a>
+      <div class="nav-pills">
+        <a class="nav-pill" href="/help/">1. Need Help Now</a>
+        <a class="nav-pill" href="/shop.html">2. Coloring &amp; Books</a>
+        <a class="nav-pill" href="/partner/">3. Science &amp; Partner</a>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <p class="eyebrow">Real Science &bull; Word-for-Word WEBU Scripture</p>
+    <h1>Steady ground for heavy days, and wonder for how God made you.</h1>
+    <p>Everything on this site is organized into three simple doors so you never have to dig for what you need. No sign-up is ever required.</p>
+
+    <div class="pillar-grid">
+      <a class="pack-link" href="/help/">
+        <span class="pack-title">1. Moment-Based Grace &amp; Calm &rarr;</span>
+        <span class="pack-sub">Facing a diagnosis, caregiving, grief, sleepless worry, or distance from God? Open a 3-minute pack made for this exact moment.</span>
+      </a>
+      <a class="pack-link" href="/shop.html">
+        <span class="pack-title">2. Cozy &amp; Creation Science Coloring Series &rarr;</span>
+        <span class="pack-sub">Bold, single-sided 8&times;8 coloring books and printable Scripture cards pairing quiet rest with real body &amp; creation science.</span>
+      </a>
+      <a class="pack-link" href="/partner/">
+        <span class="pack-title">3. Real Science, Scripture &amp; Mission Partnership &rarr;</span>
+        <span class="pack-sub">Written by a molecular pathologist pointing to Christ. Read how every resource stays free and how partners place books in waiting rooms.</span>
+      </a>
+    </div>
+
+    <div class="step-card">
+      <strong>Need 3 quiet minutes right now?</strong>
+      <p>Open our free <a href="/breathe/">3-Minute Breath Prayer</a> rooted in Genesis 2:7 and Psalm 46:10 (WEBU).</p>
+    </div>
+    <footer>
+      <p><strong>Wonderfully Made Labs</strong> &mdash; Find Him. Be with Him. Serve Him.</p>
+      <p>Encouragement and education only; not medical advice, therapy, or crisis care. Messages are not monitored around the clock. In an emergency, call 911 or call/text 988 (US).</p>
+      <p><strong>To God be the glory.</strong></p>
+    </footer>
+  </main>
+</body>
+</html>
