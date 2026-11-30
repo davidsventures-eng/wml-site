@@ -1,292 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Held | A 7-Day Guided Journal and Walk for Heavy Hearts | Wonderfully Made Labs</title>
-<meta name="description" content="Seven days for grief, stress, hurt and heartbreak: one promise from Scripture, a breath prayer, a gentle walk with audio guidance, and a few gentle writing prompts each day, with a free 25-page journal and nine audio tracks. No sign-up needed." />
-<link rel="canonical" href="https://wonderfullymadelabs.com/held/" />
-<meta property="og:title" content="Held: a 7-day guided journal and walk" />
-<meta property="og:description" content="One promise a day, a breath prayer, and a gentle walk with the God who stays." />
-<meta property="og:image" content="https://wonderfullymadelabs.com/held/art/hero.jpg" />
-<meta property="og:type" content="website" />
-<meta name="theme-color" content="#23344a" />
-<link rel="icon" type="image/png" href="/assets/favicon-48.png" />
-<link rel="preconnect" href="https://api.fontshare.com" />
-<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site/nav.css?v=4" />
-<link rel="stylesheet" href="/site/home.css?v=3" />
-<script defer src="/site/nav.js?v=4"></script>
-<script defer data-domain="wonderfullymadelabs.com" src="https://plausible.io/js/script.tagged-events.js"></script>
-<script>window.plausible = window.plausible || function(){(window.plausible.q = window.plausible.q || []).push(arguments)}</script>
-<link rel="preload" as="image" href="/held/art/hero.jpg" />
-<style>
-.h-hero{padding:0;background:var(--navy);color:#f3ede0;overflow:hidden}
-.h-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:520px}
-.h-copy{padding:64px 48px 60px max(20px,calc((100vw - 1200px)/2 + 20px));display:flex;flex-direction:column;justify-content:center}
-.h-hero .eyebrow{color:var(--gold)}
-.h-hero h1{color:#fff;font-size:clamp(44px,6vw,76px);font-weight:700;max-width:11ch}
-.h-hero .lede{color:#e9e1cf;max-width:520px}
-.h-hero .hero-verse{color:#e4dac4;border-left-color:var(--gold)}
-.h-hero .hero-verse span{color:#cdbf9f}
-.h-art{position:relative;min-height:320px}
-.h-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.h-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(35,52,74,0) 28%)}
-.h-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.h-cta .btn-line{color:#fff;border-color:rgba(255,255,255,.4)}
-.h-cta .btn-line:hover{border-color:#fff}
-.free-note{font-size:14px;color:#cdbf9f;margin:14px 0 0}
-
-.how{padding:56px 0 8px}
-.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
-.how-grid div{background:#fff;border-radius:18px;padding:20px 20px 18px;box-shadow:0 0 0 1px rgba(35,52,74,.07)}
-.how-grid b{display:block;font-family:var(--alt);color:var(--navy);font-size:17px;margin:6px 0 4px}
-.how-grid span{color:var(--soft);font-size:15.5px}
-.how-grid i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy);font-family:var(--alt);font-weight:700;font-size:14px}
-
-.days{padding:48px 0 72px;scroll-margin-top:64px}
-.picker{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 26px;padding:0;list-style:none}
-.picker button{display:flex;align-items:center;gap:8px;border:1.5px solid rgba(35,52,74,.18);background:#fff;border-radius:999px;padding:9px 16px 9px 10px;min-height:44px;cursor:pointer;font-family:var(--alt);font-weight:600;font-size:15px;color:var(--navy)}
-.picker button .dot{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--cream-2);font-size:13px;font-weight:700}
-.picker button.done .dot{background:var(--teal);color:#fff}
-.picker button[aria-current="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.picker button[aria-current="true"] .dot{background:var(--gold);color:var(--navy)}
-.picker button:hover{border-color:var(--gold)}
-
-.day{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px rgba(35,52,74,.08),0 30px 60px -40px rgba(35,52,74,.45)}
-.day-top{display:grid;grid-template-columns:.9fr 1.1fr}
-.day-img{position:relative;min-height:340px;background:var(--cream-2)}
-.day-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.day-head{padding:40px 40px 32px}
-.day-head h2{font-size:clamp(32px,4vw,46px);margin-bottom:18px}
-.promise{margin:0;padding:18px 20px;border-radius:16px;background:var(--cream);font-family:var(--display);color:var(--navy);font-size:clamp(19px,2vw,22px);line-height:1.4;font-weight:500}
-.promise cite{display:block;font-family:var(--alt);font-style:normal;font-size:13.5px;color:var(--soft);font-weight:600;margin-top:10px;letter-spacing:.02em}
-.also{margin:12px 0 0;color:var(--soft);font-size:15.5px;font-style:italic}
-.also span{font-style:normal;font-size:13px}
-.day-body{padding:8px 40px 40px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.blk{border-radius:18px;padding:22px 22px 20px;background:var(--cream)}
-.blk h3{font-family:var(--alt);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d);margin:0 0 10px}
-.blk p{margin:0}
-.blk p+p{margin-top:10px}
-.blk.wide{grid-column:1/-1}
-.blk.faith p{font-family:var(--display);color:var(--navy);font-size:20px;line-height:1.35;font-weight:500}
-.listen{background:var(--navy);color:#e9e1cf}
-.listen h3{color:var(--gold)}
-.listen audio{width:100%;margin-top:14px;height:44px}
-.listen .meta{font-size:14px;color:#cdbf9f;margin-top:8px}
-.listen details{margin-top:12px}
-.listen summary{cursor:pointer;font-family:var(--alt);font-weight:600;color:#fff;font-size:15px}
-.listen .tx{font-size:15px;color:#dcd3bf;margin-top:8px;white-space:pre-line}
-.bp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
-.bp div{background:#fff;border-radius:14px;padding:14px}
-.bp small{display:block;font-family:var(--alt);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
-.bp b{display:block;font-family:var(--display);color:var(--navy);font-weight:500;font-size:19px;line-height:1.25;margin-top:4px}
-.journal label{display:block;font-weight:700;color:var(--navy);margin:14px 0 8px;font-size:16.5px}
-.journal label:first-of-type{margin-top:0}
-.journal textarea{font:inherit;font-size:16px;width:100%;min-height:120px;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(35,52,74,.18);background:#fff;color:var(--ink);resize:vertical}
-.journal textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(42,125,140,.15)}
-.saved{font-size:13.5px;color:var(--soft);margin-top:8px;min-height:1.3em}
-.pray p{font-style:italic;font-size:18px;color:var(--navy)}
-.day-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:0 40px 36px}
-.day-foot .fine{flex:1 1 240px;font-size:14px;color:var(--soft);margin:0}
-.btn[disabled]{opacity:.5;cursor:default;transform:none}
-button.btn{cursor:pointer;font-family:var(--alt)}
-
-.tools{padding:0 0 64px}
-.tools-in{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
-.tools .card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 0 0 1px rgba(35,52,74,.08)}
-.tools h2{font-size:28px;margin-bottom:8px}
-.tools .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.next a{display:block;text-decoration:none;color:var(--ink);padding:12px 14px;border-radius:12px;background:var(--cream);margin-top:8px}
-.next a b{display:block;color:var(--navy);font-family:var(--alt)}
-.next a span{font-size:14px;color:var(--soft)}
-.next a:hover{box-shadow:0 0 0 2px var(--gold)}
-.care{max-width:860px;margin:0 auto;padding:0 20px 24px}
-.care p{background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 0 0 1px rgba(168,69,42,.25);font-size:15px;margin:0 0 10px}
-.glory{text-align:center;font-family:var(--display);color:var(--navy);font-size:20px;padding:10px 0 56px;margin:0}
-.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--navy);color:#fff;padding:12px 18px;border-radius:999px;font-family:var(--alt);font-weight:600;font-size:15px;transition:all .25s;pointer-events:none;z-index:50}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
-@media (max-width:900px){
-  .h-grid{grid-template-columns:1fr;min-height:0}
-  .h-art{order:-1;min-height:240px}
-  .h-art::after{background:linear-gradient(0deg,var(--navy) 0%,rgba(35,52,74,0) 55%)}
-  .h-copy{padding:8px 20px 44px}
-  .how-grid{grid-template-columns:1fr}
-  .day-top{grid-template-columns:1fr}
-  .day-img{min-height:220px}
-  .day-head{padding:26px 22px 20px}
-  .day-body{grid-template-columns:1fr;padding:4px 22px 24px;gap:14px}
-  .day-foot{padding:0 22px 26px}
-  .day-foot .btn{flex:1 1 100%}
-  .tools-in{grid-template-columns:1fr}
-  .tools .card{padding:22px}
-}
-@media (max-width:420px){.bp{grid-template-columns:1fr}}
-@media print{
-  .nav,header,footer,.h-hero,.how,.picker,.listen,.day-foot,.tools,.toast,.care,.glory,#site-nav,.site-footer{display:none!important}
-  body.home{background:#fff}
-  .days{padding:0}
-  .day{box-shadow:none}
-  .day-img{display:none}
-}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://wonderfullymadelabs.com/held/","name":"Held: a 7-day guided journal and walk","description":"Seven days of Scripture, breath prayer, a gentle walk with audio guidance, and journal questions for grief, stress, hurt and heartbreak.","publisher":{"@type":"Organization","name":"Wonderfully Made Labs"}}</script>
-<style>
-.bookends{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:28px}
-.bookends .blk{background:#fff;border:1px solid rgba(35,52,74,.12);border-radius:14px;padding:18px}
-.bookends h3{margin:0 0 6px;font-size:1.05rem}.bookends p{margin:0 0 12px}.bookends audio{width:100%}
-.day .close{font-style:italic}
-.day .listen .meta a{color:#f3d58a;text-decoration:underline}
-.bookends h3{color:#23344a}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Held ? A 7-Day Journal &amp; Audio Guide for Heavy Hearts ? Wonderfully Made Labs</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; margin: 0; padding: 0; background: #FCF8F2; color: #23344a; }
+    .safety-banner { background: #23344a; color: #FCF8F2; padding: 0.75rem 1.25rem; font-size: 0.9rem; text-align: center; }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem; }
+    h1, h2 { color: #2B4F72; }
+    blockquote { border-left: 3px solid #C8922A; margin: 1rem 0; padding-left: 1rem; font-style: italic; }
+    .card { background: #ffffff; border: 1px solid #d9d0c1; border-radius: 8px; padding: 1.15rem 1.25rem; margin: 1rem 0; }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #d9d0c1; font-size: 0.9rem; }
+  </style>
 </head>
-<body class="home">
-<main id="main">
-<section class="h-hero" aria-labelledby="hH">
-  <div class="h-grid">
-    <div class="h-copy">
-      <p class="eyebrow">Held &middot; 7 days</p>
-      <h1 id="hH">You are held.</h1>
-      <p class="lede">For grief, stress, hurt and heartbreak. Each day brings one promise from Scripture, a breath prayer, a gentle walk with a guide in your ear, and a few lines to write if you want to. Go at your own pace: seven days, or seven weeks. A hard day is not a failed day.</p>
-      <div class="h-cta">
-        <a class="btn btn-gold" href="#days" id="startBtn" data-t="held_start">Start Day 1</a>
-        <a class="btn btn-line" href="/held/held-journal.pdf" download data-t="held_pdf">Free journal (PDF, 25 pages)</a>
-      </div>
-      <p class="free-note">No sign-up needed. What you write stays on this device.</p>
-      <p class="hero-verse">&ldquo;The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.&rdquo; <span>Psalm 34:18 (WEBU)</span></p>
-    </div>
-    <div class="h-art"><img src="/held/art/hero.jpg" alt="An old stone archway with its wooden door open onto a sunlit path through wildflowers" width="1600" height="900" fetchpriority="high" /></div>
-  </div>
-</section>
+<body>
+  <div class="safety-banner">If you are in danger or crisis, call 911, or call or text 988 (US) any time, day or night.</div>
+  <main>
+    <p><strong>Wonderfully Made Labs</strong> ? <a href="/help/">Back to Help</a></p>
+    <h1>Held</h1>
+    <p>You were not made to carry grief by sheer willpower. You were made to be held. Seven quiet days of Scripture, honest space to grieve, and steady ground when a loss has changed everything.</p>
 
-<section class="how" aria-labelledby="howH">
-  <div class="wrap">
-    <p class="eyebrow">How each day works</p>
-    <h2 id="howH">Listen, walk, then write.</h2>
-    <div class="how-grid">
-      <div><i>1</i><b>Press play and walk</b><span>A calm voice reads the day&rsquo;s promise and walks with you for about six minutes. If you can&rsquo;t walk today, sit by a window and listen.</span></div>
-      <div><i>2</i><b>Pray with your breath</b><span>Breathe in one short line, breathe out another. A long, slow exhale helps your body settle while your heart turns to Him.</span></div>
-      <div><i>3</i><b>Write a little, or not at all</b><span>Short, optional prompts. Setting the pen down is allowed. Type here and it saves on your device, or print the journal and write by hand.</span></div>
-    </div>
+    <h2>Right now ? about 3 minutes</h2>
+    <blockquote>&ldquo;The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.&rdquo;</blockquote>
+    <p>Psalm 34:18 (WEBU)</p>
+    <p>Breathe in slowly: <em>Be still.</em> Breathe out slowly: <em>and know that I am God.</em> Repeat for one quiet minute, and let the words settle. (from Psalm 46:10 (WEBU))</p>
 
-    <div class="bookends">
-      <div class="blk"><h3>Before you walk</h3><p>A two-minute welcome. Listen once before Day 1.</p><audio controls preload="none" src="/held/audio/Held-00-Welcome-Before-You-Walk.mp3" data-n="0"></audio></div>
-      <div class="blk"><h3>A blessing for the hard days</h3><p>For after Day 7, or any day you need it.</p><audio controls preload="none" src="/held/audio/Held-08-A-Blessing-for-the-Hard-Days.mp3" data-n="8"></audio></div>
-    </div>
-  </div>
-</section>
+    <h2>To keep</h2>
+    <blockquote>&ldquo;Jesus wept.&rdquo;</blockquote>
+    <p>John 11:35 (WEBU). At the tomb of His friend Lazarus, Jesus knew He was about to call him out alive. He knew how the story ended, and still He wept. He does not rush your tears.</p>
+    <blockquote>&ldquo;He heals the broken in heart, and binds up their wounds.&rdquo;</blockquote>
+    <p>Psalm 147:3 (WEBU)</p>
 
-<section class="days" id="days" aria-labelledby="daysH">
-  <div class="wrap">
-    <p class="eyebrow" id="progress">Your seven days</p>
-    <h2 id="daysH">Choose your day.</h2>
-    <ol class="picker" id="picker" aria-label="Days"></ol>
-    <article class="day" id="day" tabindex="-1" aria-live="polite"></article>
-  </div>
-</section>
-
-<section class="tools" aria-label="Your journal">
-  <div class="wrap tools-in">
+    <h2>The 7-Day Rhythm</h2>
     <div class="card">
-      <h2>Keep what you wrote.</h2>
-      <p class="sub">Your answers stay in this browser on this device. Download a copy to keep, or print the journal pages and write by hand.</p>
-      <div class="acts">
-        <button class="btn btn-gold" type="button" id="dlBtn">Download my journal</button>
-        <a class="btn btn-line" href="/held/held-journal.pdf" download data-t="held_pdf">Free journal (PDF, 25 pages)</a>
-        <button class="btn btn-line" type="button" id="clearBtn">Clear my answers</button>
-      </div>
+      <p><strong>Day 1 ? Permission to Weep:</strong> John 11:35 (WEBU) &bull; Grief is the measure of love, not a failure of faith.</p>
+      <p><strong>Day 2 ? Near to the Broken Heart:</strong> Psalm 34:18 (WEBU) &bull; God does not wait for you to feel strong before He draws close.</p>
+      <p><strong>Day 3 ? Every Tear Recorded:</strong> Psalm 56:8 (WEBU) &bull; Nothing you carry in the dark goes unseen.</p>
+      <p><strong>Day 4 ? Even in the Valley:</strong> Psalm 23:4 (WEBU) &bull; His presence walks inside the shadow with you.</p>
+      <p><strong>Day 5 ? Carrying One Another:</strong> Galatians 6:2 (WEBU) &bull; Letting someone bring a meal or sit beside you is part of Christ&rsquo;s law.</p>
+      <p><strong>Day 6 ? Honest Unbelief:</strong> Mark 9:24 (WEBU) &bull; Bring Him the faith you have, even mixed with tears.</p>
+      <p><strong>Day 7 ? Comfort That Flows Onward:</strong> 2 Corinthians 1:3&ndash;4 (WEBU) &bull; In His time, the comfort you receive becomes shelter for someone else.</p>
     </div>
-    <div class="card next">
-      <h2>When you need more</h2>
-      <a href="/walk/" data-t="held_next_walk"><b>Walk with Him</b><span>Start from how you feel right now</span></a>
-      <a href="/breathe/" data-t="held_next_breathe"><b>Breath Prayer</b><span>Three quiet minutes, breathing a verse</span></a>
-      <a href="/jesus/#pray" data-t="held_next_pray"><b>Ask us to pray for you</b><span>Share what is heavy. It stays private.</span></a>
-      <a href="/jesus/" data-t="held_next_jesus"><b>Who is Jesus?</b><span>The good news, simply</span></a>
-    </div>
-  </div>
-</section>
 
-<div class="care">
-  <p><b>If you are in danger or thinking about ending your life,</b> please call or text <a href="tel:988">988</a> (the Suicide &amp; Crisis Lifeline in the US) or your local emergency number now. You are not alone.</p>
-  <p>Held is for encouragement and prayer. It isn&rsquo;t a replacement for care from a doctor, counselor or pastor. If grief or worry feels too heavy to carry, please reach out to someone you trust.</p>
-</div>
-<p class="glory">To God be the glory.</p>
-</main>
-<div class="toast" id="toast" role="status"></div>
+    <h2>Next step</h2>
+    <p><a href="/jesus/">Ask us to pray</a> &mdash; Share a name or a burden. We read every message and pray over each one.</p>
 
-<script>
-(function(){
-  var D = [{"n": 1, "title": "He Is Near", "need": "For a broken heart", "img": 1, "ref": "Psalm 34:18", "verse": "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.", "also": ["Psalm 56:8", "You count my wanderings. You put my tears into your container. Aren’t they in your book?"], "audio": "/held/audio/Held-01-Day-One-He-Is-Near.mp3", "mins": 6, "page": 5, "alt": "A footpath through tall grass beside a misty lake at dawn, with a small wooden bench by the shore", "faith": "Notice what the verse does not say. It does not say God is near to those who have pulled themselves together. It says He is near, present tense, to those who have a broken heart. Brokenness is not the barrier to His presence. It is where He promises to be found.", "wonder": "Grief is not only an emotion. Loss and heavy stress show up in the body: broken sleep, a weak appetite, a racing or heavy heart, tiredness that rest doesn't fix. If your body feels unsteady right now, you are not imagining it, and you are not failing spiritually. You are a soul and a body, fearfully and wonderfully made.", "bin": "You are near…", "bout": "…to the brokenhearted.", "walk": "Walk slowly for about ten minutes. Look for one small sign of His care in creation: light through leaves, birdsong, cool air. Whisper the verse once, mid-walk.", "qs": ["Today, the heaviest part is…", "One thing I wish people understood is…", "Lord, what I most need from You today is…"], "close": "You do not have to feel His nearness for it to be true. Feelings are weather; His promise is climate. He is near, because He said so, and He does not lie."}, {"n": 2, "title": "He Binds Up Wounds", "need": "For slow healing", "img": 5, "ref": "Psalm 147:3", "verse": "He heals the broken in heart, and binds up their wounds.", "audio": "/held/audio/Held-02-Day-Two-He-Binds-Up-Wounds.mp3", "mins": 6, "page": 7, "alt": "Wildflowers along a garden path beside a small pool reflecting the golden sky", "faith": "The verse just before this one says He counts the stars and calls them all by name. In the next breath He is bending over broken hearts, binding wounds. Binding a wound is slow, gentle, near and repeated. If your healing feels slow, that does not mean it isn't happening.", "wonder": "Your body was designed to repair itself in stages, and most of that repair is invisible while it happens. Much of the deepest restoration happens in sleep, which grief often disturbs. Studies find that regular activity, even walking, is linked with modestly better sleep. You can't force your heart to heal faster, but you can give your body daylight, movement and rest.", "bin": "You heal the broken in heart…", "bout": "…and bind up their wounds.", "walk": "If you can, walk somewhere living for fifteen to twenty minutes: trees, a garden, water, open sky. Leave the headphones off for part of it. Notice five things you can see, four you can hear, three you can feel.", "qs": ["One wound I keep expecting to be “over” by now is…", "A way I have seen God bind up a wound before is…", "Today I will give my body one condition for healing (daylight, a walk, an earlier night, a real meal, water). Mine is…"], "close": "Binding takes time, and the Binder is patient. You do not need to be healed by Friday. You need only stay near the Healer."}, {"n": 3, "title": "He Will Never Leave", "need": "For loneliness and loss", "img": 3, "ref": "Deuteronomy 31:8", "verse": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.", "also": ["from Hebrews 13:5", "I will in no way leave you, neither will I in any way forsake you."], "audio": "/held/audio/Held-03-Day-Three-He-Will-Never-Leave.mp3", "mins": 6, "page": 9, "alt": "An ancient olive tree on a sunlit hillside with a path passing beside it", "faith": "Moses spoke these words at a border, to people about to walk into a future they could not see. God's word for a border-crossing is not a map. It is a presence: He goes before you, He will be with you, He will not fail you nor forsake you. People may leave. Plans may leave. He will not.", "wonder": "Across 148 studies and more than 300,000 people, stronger relationships were linked with a markedly greater likelihood of survival. God did not design you to grieve in a sealed room. Connection is not a distraction from healing. It is one of its God-given means.", "bin": "You go before me…", "bout": "…and You will not leave me.", "walk": "Walk ten to fifteen minutes. If you can, invite someone to walk with you for part of the way. If no one is free, walk and talk to God out loud about the future you're afraid of.", "qs": ["The future I am most afraid of right now is…", "One person God has used to carry me, even a little, is…", "Someone I could let in a little more, and one small way I could do it this week, is…"], "close": "You may feel alone today. You are not abandoned. There is a difference, and on the hard days it has a name: He will not fail you nor forsake you."}, {"n": 4, "title": "His Love Cannot Be Lost", "need": "For heartbreak", "img": 6, "ref": "Romans 8:38–39", "verse": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.", "also": ["Zephaniah 3:17", "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."], "audio": "/held/audio/Held-04-Day-Four-His-Love-Cannot-Be-Lost.mp3", "mins": 6, "page": 11, "alt": "A hillside of wildflowers at golden hour with birds in a glowing sky", "faith": "Paul listed everything that might come between you and God's love, and death itself is on the list, crossed out. Then he closed with a sweep: nor any other created thing. A person may withdraw their love. God cannot be talked out of His.", "wonder": "Your Creator built a daily reset into creation. Light returns every morning whether you feel hopeful or not, and your body runs on rhythms of sleep and waking that begin again and again. His mercies are new every morning, too (Lamentations 3:22–23). You don't need a lifetime of strength today, only today's mercy.", "bin": "Great is Your faithfulness…", "bout": "…Your mercies are new every morning.", "walk": "Walk fifteen minutes, in the morning if you can. Quietly name what your heart has been fearing, and after each one answer with the verse: cannot separate me from Your love. Step. Cannot separate. Step. Cannot separate.", "qs": ["A lie my pain keeps telling me about God's love is…", "The truth, in Scripture's own words, is… (copy out Romans 8:38–39 by hand)", "One mercy I can already see this morning, however small, is…"], "close": "You are not hard to love, and you are not almost loved. In Christ, you are loved with a love that nothing in creation can interrupt. Sleep tonight under that sentence."}, {"n": 5, "title": "Cast Your Cares", "need": "For stress and worry", "img": 2, "ref": "Philippians 4:6–7", "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.", "also": ["1 Peter 5:7", "casting all your worries on him, because he cares for you."], "audio": "/held/audio/Held-05-Day-Five-Cast-Your-Cares.mp3", "mins": 6, "page": 13, "alt": "A misty meadow at sunrise with soft light across the grass and low hills", "faith": "God does not scold the worried mind. He offers a transfer: bring Him the whole list, and receive a different guard, His peace, standing watch over your heart and thoughts. The peace is promised when the requests are made known to God, not only when things work out.", "wonder": "God gave your body an alarm system, and it is a gift. But an alarm built for minutes can stay on for weeks after a loss. A tight chest or a mind replaying conversations at 2 a.m. is an alarm working overtime, not a faith failure. Slow breathing, with the out-breath a little longer than the in-breath, is linked in research with calmer body rhythms and modest relief from stress.", "bin": "I bring this to You…", "bout": "…and Your peace will guard me.", "walk": "Walk fifteen to twenty minutes at a pace that lets you breathe through your nose. Each time a worry surfaces, hand it over in one sentence, “Lord, this one too,” then return to your steps and the sky. Worry may visit. It does not get to lead the walk.", "qs": ["Set a timer for ten minutes. Lord, I give You…", "When the timer ends, read Philippians 4:6–7 once more. What do you want to remember?"], "close": "Tonight, something will stand guard over your heart and thoughts. It does not have to be your worry. By His promise, it can be His peace."}, {"n": 6, "title": "Through the Valley", "need": "For the long, hard stretch", "img": 4, "ref": "Psalm 23:4", "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.", "also": ["Isaiah 43:2", "When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you."], "audio": "/held/audio/Held-06-Day-Six-Through-the-Valley.mp3", "mins": 7, "page": 15, "alt": "A wooden bench in the shade of a large tree beside a quiet stream", "faith": "Three words hold this verse together: walk, through, with. The pace of grief is a walking pace, and the Shepherd matches it. The valley is a passage, not a permanent address. And the promise is not the absence of the valley. It is the presence of the Shepherd in it.", "wonder": "About a third of the Psalms are laments. Crying out and asking how long is not the opposite of faith; it is one of its native languages. Grief also moves in waves, forward and back. Across 75 trials, walking was linked with real drops in symptoms of depression and anxiety. A wave is just the valley curving. Keep walking.", "bin": "You are with me…", "bout": "…in this valley too.", "walk": "Take today's longest walk, twenty to thirty minutes if you are able, somewhere with a view of distance. Walk at grief's pace without apology. If a wave rises, let it. Tears on the path are allowed.", "qs": ["Turn: Lord, I come to You because…", "Tell and ask: here is what has happened, what it has cost, and what I am asking You for…", "Trust: here is what I know is still true about You…"], "close": "You are not lost in the valley. You are being led through it, at walking pace, by a Shepherd who has never once lost a sheep He went after."}, {"n": 7, "title": "Strength for the Next Step", "need": "For the road ahead", "img": 7, "ref": "from Isaiah 40:31", "verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.", "also": ["Revelation 21:4", "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away."], "audio": "/held/audio/Held-07-Day-Seven-Strength-for-the-Next-Step.mp3", "mins": 6, "page": 18, "alt": "Sunrise over rolling hills with a path leading toward the light", "faith": "Read the promise the way a grieving person lives it: walk and not faint comes before running, and running before flying. God's promise to the weary is not that they will skip the walking. It is that in the waiting, strength is renewed. This promise is for the ones who have no might. If that is you today, you qualify completely.", "wonder": "Everything this week has been small on purpose. That is how recovery is built into bodies and lives. In large studies, even about 75 minutes a week of brisk walking was linked with a meaningfully lower risk of depression. You walk out of a hard season one ordinary, grace-carried day at a time.", "bin": "I wait for You, Lord…", "bout": "…renew my strength.", "walk": "Walk twenty minutes, and some of it just slightly beyond easy, if your body allows. Not to prove anything. End by standing still and praying Romans 15:13 over yourself and everyone you know who is grieving.", "qs": ["The smallest faithful next step in my life, just the next step, is…", "One thing I want to remember from this week, for the next hard day, is…", "A note to my future self, for a day when the valley curves back…"], "close": "You began this week wondering if you would make it through seven days. You have, carried. The same hands hold tomorrow."}];
-  var KEY='wml-held-v2';
-  var st={day:1,done:{},ans:{}};
-  try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(st,s);}catch(e){}
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
-  function track(n,p){try{window.plausible&&window.plausible(n,{props:p||{}})}catch(e){}}
-  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function q(t){return t.replace(/^\u201c/,'').replace(/\u201d$/,'')}
-  var picker=document.getElementById('picker'),box=document.getElementById('day'),toast=document.getElementById('toast');
-  function flash(m){toast.textContent=m;toast.classList.add('show');clearTimeout(flash.t);flash.t=setTimeout(function(){toast.classList.remove('show')},2200)}
-  function nDone(){return Object.keys(st.done).length}
-  function drawPicker(){
-    picker.innerHTML=D.map(function(d){return '<li><button type="button" data-d="'+d.n+'" class="'+(st.done[d.n]?'done':'')+'" aria-current="'+(st.day===d.n)+'"><span class="dot">'+(st.done[d.n]?'\u2713':d.n)+'</span>'+esc(d.title)+'</button></li>'}).join('');
-    var c=nDone();document.getElementById('progress').textContent=c?('Your seven days \u00b7 '+c+' of 7 walked'):'Your seven days';
-    var sb=document.getElementById('startBtn');var nx=firstOpen();sb.textContent=c===0?'Start Day 1':(c===7?'Walk it again':'Continue with Day '+nx);sb.dataset.day=nx;
-  }
-  function firstOpen(){for(var i=1;i<=7;i++)if(!st.done[i])return i;return 1}
-  function draw(focus){
-    var d=D[st.day-1],a=st.ans[d.n]||{};
-    
-    box.innerHTML=
-     '<div class="day-top"><div class="day-img"><img src="/held/art/day'+d.img+'.jpg" alt="'+esc(d.alt)+'" width="1200" height="900" /></div>'+
-     '<div class="day-head"><p class="eyebrow">Day '+d.n+' of 7 \u00b7 '+esc(d.need)+'</p><h2>'+esc(d.title)+'</h2>'+
-     '<blockquote class="promise">\u201c'+esc(q(d.verse))+'\u201d<cite>'+esc(d.ref)+' (WEBU)</cite></blockquote>'+
-     (d.also?'<p class="also">\u201c'+esc(q(d.also[1]))+'\u201d <span>'+esc(d.also[0])+' (WEBU)</span></p>':'')+
-     '</div></div>'+
-     '<div class="day-body">'+
-      '<div class="blk listen wide"><h3>Walk with the audio guide</h3><p>Press play, put the phone in your pocket, and walk at whatever pace your body allows.</p>'+
-       '<audio controls preload="none" src="'+d.audio+'" data-n="'+d.n+'"></audio><p class="meta">About '+d.mins+' minutes \u00b7 made to be heard on your walk</p>'+
-       '<p class="meta"><a href="/held/held-journal.pdf#page='+d.page+'" target="_blank" rel="noopener">Read this day in the journal instead</a></p></div>'+
-      '<div class="blk"><h3>Wonder</h3><p>'+esc(d.wonder)+'</p></div>'+
-      '<div class="blk faith"><h3>Faith</h3><p>'+esc(d.faith)+'</p></div>'+
-      '<div class="blk"><h3>Breath prayer</h3><div class="bp"><div><small>Breathe in</small><b>'+esc(d.bin)+'</b></div><div><small>Breathe out</small><b>'+esc(d.bout)+'</b></div></div></div>'+
-      '<div class="blk"><h3>Today&rsquo;s walk</h3><p>'+esc(d.walk)+'</p></div>'+
-      '<div class="blk wide journal"><h3>Journal</h3>'+
-       d.qs.map(function(qq,i){var k='q'+(i+1);return '<label for="'+k+'">'+esc(qq)+'</label><textarea id="'+k+'" data-k="'+k+'" placeholder="'+(i?'A word or a line is enough.':'Write anything. He already knows.')+'">'+esc(a[k]||'')+'</textarea>'}).join('')+
-       '<p class="saved" id="saved"></p></div>'+
-      '<div class="blk wide pray"><h3>Before you close</h3><p class="close">'+esc(d.close)+'</p></div>'+
-     '</div>'+
-     '<div class="day-foot"><p class="fine">'+(st.done[d.n]?'You walked this day. You can come back to it anytime.':'When you have walked and written, mark the day as done.')+'</p>'+
-      (st.day>1?'<button class="btn btn-line" type="button" data-step="-1">Day '+(d.n-1)+'</button>':'')+
-      '<button class="btn btn-gold" type="button" id="doneBtn">'+(d.n===7?(st.done[7]?'Day 7 walked':'I walked Day 7'):(st.done[d.n]?'Go to Day '+(d.n+1):'I walked today \u00b7 next day'))+'</button></div>';
-    var au=box.querySelector('audio');au.addEventListener('play',function(){track('Held audio play',{day:String(d.n),src:'muse'})},{once:true});
-    box.querySelectorAll('textarea').forEach(function(t){t.addEventListener('input',function(){st.ans[d.n]=st.ans[d.n]||{};st.ans[d.n][t.dataset.k]=t.value;save();var s=document.getElementById('saved');s.textContent='Saved on this device';clearTimeout(t._t);t._t=setTimeout(function(){s.textContent=''},1800)})});
-    if(focus){box.focus({preventScroll:true});document.getElementById('days').scrollIntoView({behavior:'smooth',block:'start'})}
-  }
-  function go(n,focus){st.day=Math.min(7,Math.max(1,n));save();drawPicker();draw(focus);try{history.replaceState(null,'','#day-'+st.day)}catch(e){}}
-  picker.addEventListener('click',function(e){var b=e.target.closest('button[data-d]');if(b)go(+b.dataset.d,true)});
-  box.addEventListener('click',function(e){
-    var s=e.target.closest('[data-step]');if(s){go(st.day+(+s.dataset.step),true);return}
-    if(e.target.closest('#doneBtn')){var n=st.day;if(!st.done[n]){st.done[n]=Date.now();track('Held day done',{day:String(n)})}save();
-      if(n<7){go(n+1,true);flash('Day '+n+' walked. Day '+(n+1)+' is ready when you are.')}else{drawPicker();draw(false);flash('Seven days walked. You are held.')}}
-  });
-  document.getElementById('startBtn').addEventListener('click',function(e){e.preventDefault();go(+this.dataset.day||1,true);track('Held start')});
-  document.getElementById('dlBtn').addEventListener('click',function(){
-    var out='HELD \u00b7 My 7-day journal\nwonderfullymadelabs.com/held/\n\n';
-    D.forEach(function(d){var a=st.ans[d.n]||{};out+='DAY '+d.n+': '+d.title.toUpperCase()+'\n\u201c'+q(d.verse)+'\u201d '+d.ref+' (WEBU)\n\n'+d.qs.map(function(qq,i){return qq+'\n'+(a['q'+(i+1)]||'')}).join('\n\n')+'\n\n--------------------\n\n'});
-    out+='To God be the glory.\n';
-    var b=new Blob([out],{type:'text/plain'}),u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='Held-my-journal.txt';document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000);track('Held journal download');flash('Your journal was downloaded');
-  });
-  var armed=false;document.getElementById('clearBtn').addEventListener('click',function(){
-    if(!armed){armed=true;this.textContent='Tap again to clear';var b=this;setTimeout(function(){armed=false;b.textContent='Clear my answers'},4000);return}
-    st.ans={};st.done={};save();armed=false;this.textContent='Clear my answers';go(1,false);flash('Your answers were cleared');
-  });
-  var m=location.hash.match(/day-(\d)/);go(m?+m[1]:(st.day||1),!!m);
-  setTimeout(function(){for(var i=1;i<=7;i++){var im=new Image();im.src='/held/art/day'+i+'.jpg'}},2000);
-})();
-</script>
+    <footer>
+      <p>Wonderfully Made Labs offers encouragement and education, not medical advice, therapy, or crisis care. We do not monitor messages around the clock. If you are in danger or crisis, call 911, or call or text 988 (US) any time, day or night, and reach a person near you.</p>
+      <p><strong>To God be the glory.</strong></p>
+    </footer>
+  </main>
 </body>
 </html>
