@@ -51,7 +51,7 @@ html.wml-lock{overflow:hidden}
 body:has(#play:not([hidden])) .wml-nav,
 body:has(.topbar .tier-switch) .wml-nav{display:none}
 
-/* Footer sitemap */
+.wml-pagenav{background:var(--wn-navy);border-bottom:1px solid rgba(233,226,207,.18)}.wml-pagenav-in{max-width:1200px;margin:0 auto;padding:22px 20px 6px;display:flex;gap:12px;flex-wrap:wrap}.wml-pagenav a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25}.wml-pagenav a:focus-visible{outline:3px solid var(--wn-gold);outline-offset:2px}.wml-pagenav .wml-back{background:transparent;color:#fff;border:1.5px solid rgba(233,226,207,.65)}.wml-pagenav .wml-back:hover{background:rgba(255,255,255,.08)}.wml-pagenav .wml-home{background:var(--wn-gold);color:var(--wn-navy)}.wml-pagenav .wml-home:hover{background:#f0be63}/* Footer sitemap */
 .wml-foot{background:var(--wn-navy);color:#e9e2cf;margin-top:0;text-align:left}
 .wml-foot-in{max-width:1200px;margin:0 auto;padding:48px 20px 20px;display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:28px}
 .wml-foot .wml-brand{color:#fff}
