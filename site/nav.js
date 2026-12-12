@@ -82,7 +82,7 @@
 
   var LOGO = '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#23344a"/><path d="M16 6v20M10 12h12" stroke="#e8b04b" stroke-width="3" stroke-linecap="round"/></svg>';
 
-  function build() {
+  function wmlFallback(p){p=p.replace(/\/+$/,'')||'/';if(p.indexOf('/free/')===0)return '/free/';if(p.indexOf('/news/')===0)return '/latest/';if(p==='/heart')return '/learn/';if(p==='/still-waters'||p==='/first-week')return '/diagnosis/';if(p==='/diagnosis'||p==='/caregiver'||p==='/far'||p==='/worry'||p==='/now'||p==='/held'||p==='/telling-the-kids')return '/help/';return '/';}function wmlPagenav(){if(path==='/')return '';return '<nav class="wml-pagenav" aria-label="Page navigation"><div class="wml-pagenav-in"><a class="wml-back" data-wml-back href="'+wmlFallback(path)+'">&larr; Back</a><a class="wml-home" href="https://wonderfullymadelabs.com/">Home</a></div></nav>';}function wmlBindBack(f){var b=f.querySelector('[data-wml-back]');if(!b)return;b.addEventListener('click',function(e){try{var r=document.referrer;if(r&&new URL(r,location.href).origin===location.origin){e.preventDefault();history.back();}}catch(err){}});}function build() {
     if (document.querySelector('.wml-nav')) return;
     var header = el('header', { class: 'wml-nav', role: 'banner' });
     var groups = MENU.map(function (g) {
@@ -160,7 +160,7 @@
     /* footer sitemap */
     if (!document.querySelector('.wml-foot') && !document.body.hasAttribute('data-no-sitemap')) {
       var f = el('footer', { class: 'wml-foot' });
-      f.innerHTML = '<div class="wml-foot-in">' +
+      f.innerHTML = wmlPagenav() + '<div class="wml-foot-in">' +
         '<div class="wml-foot-brand"><a class="wml-brand" href="/">' + LOGO + '<span>Wonderfully Made Labs</span></a>' +
         '<p>A quiet place to find the Lord, spend time with Him, and see His glory in what He made.</p>' +
         '<a class="wml-foot-cta" href="https://inhisglorypsalms13914.substack.com/subscribe" target="_blank" rel="noopener">Get a note when something new opens</a>' +
@@ -170,7 +170,7 @@
         }).join('') +
         '<div class="wml-foot-col"><h4>Serve</h4><a href="/#serve">Serve with us</a><a href="/mission/">Mission Funded</a><a href="/color/#boardH">Fellowship board</a><a href="/latest/">Latest videos &amp; posts</a><a href="/free/">Free Printables</a><a href="/shop.html">The Shop</a><a href="https://www.etsy.com/shop/WonderfullyMadeLab" target="_blank" rel="noopener">Printables on Etsy</a><a href="https://buy.stripe.com/9B600ka9p5aiddBcX39Zm00" target="_blank" rel="noopener">Support the mission</a><a href="/learn/">The full library</a></div>' +
         '</div><p class="wml-foot-fine">Scripture quotations are from the World English Bible Updated. Educational content, not medical advice. To God be the glory.</p>';
-      document.body.appendChild(f);
+      document.body.appendChild(f);wmlBindBack(f);
     }
   }
 
