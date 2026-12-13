@@ -1089,6 +1089,31 @@ footer .src{font-size:.78rem;color:#8ba0b3;max-width:760px;margin:14px auto 0;li
 .p-callout li{color:var(--ink);font-size:1rem;line-height:1.55;margin:0 0 7px}
 
 /* grouped definition lists (tests, treatments, meds, habits, faith ways) */
+
+/* ============================================================
+   Learn — bare "hope-band" story endings (story2/story3/story4)
+   module2.js, module3.js and cancer-module.js render the
+   "A Word of Hope" section directly on the cream page
+   background, with no navy .hope-card behind it. The .hope-*
+   colors above are designed for that navy card (cream title,
+   pale-tan #e7ddc7 body), so on cream they were unreadable —
+   the title was invisible and the body nearly so. On the bare
+   band, use the standard dark readable colors at full opacity.
+   The navy-card version in app.js is untouched.
+   ============================================================ */
+.hope-band .hope-eyebrow{color:#8A5F14}
+.hope-band .hope-title{color:var(--navy)}
+.hope-band .hope-lede{color:#23344a;opacity:1}
+.hope-band .hope-more>p{color:#23344a}
+.hope-band .hope-verse{color:#23344a}
+.hope-band .hope-verse cite{color:#8A5F14}
+.hope-band .hope-steps{border-color:rgba(201,138,43,.45);background:rgba(232,176,75,.08)}
+.hope-band .hope-steps-title{color:#8A5F14}
+.hope-band .hope-steps ol{color:#23344a}
+.hope-band .hope-steps li strong{color:#23344a}
+.hope-band .hope-prayer p{color:#23344a}
+.hope-band .hope-prayer-label{color:#8A5F14}
+.hope-band .hope-after{color:#23344a}
 .p-group{max-width:760px;margin:30px auto 0}
 .p-group-h{font-size:1.25rem;color:var(--navy);margin:0 0 6px;text-align:center}
 .p-group-note{color:var(--ink-soft);font-size:.95rem;text-align:center;margin:0 auto 16px;max-width:560px}
