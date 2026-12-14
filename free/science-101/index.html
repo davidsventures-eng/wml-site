@@ -12,23 +12,55 @@
 <link rel="icon" type="image/png" href="/assets/favicon-48.png" />
 <style>
 :root{--navy:#1f2f4f;--gold:#c9a24a;--cream:#fbf6ea;--ink:#2b2a28;--muted:#5d5a52}
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--ink);line-height:1.6}
-header{background:var(--navy);color:#fff;padding:22px 20px 30px;text-align:center}header a{color:#fff}
-.nav{max-width:900px;margin:0 auto 14px;display:flex;justify-content:space-between;font-family:system-ui,sans-serif;font-size:15px}.nav a{text-decoration:none;opacity:.9}
-.eyebrow{color:var(--gold);font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
-h1{margin:6px 0 6px;font-size:clamp(28px,4.5vw,42px);line-height:1.15}header p{margin:0 auto;max-width:640px;color:#e9e4d6}
-main{max-width:900px;margin:0 auto;padding:28px 18px 40px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px}
-@media(max-width:760px){main{grid-template-columns:1fr}}
-.prev{background:#fff;border-radius:14px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35);padding:12px;align-self:start}.prev img{width:100%;height:auto;display:block}
-blockquote{margin:0 0 14px;padding:14px 18px;background:#fff;border-left:4px solid var(--gold);border-radius:8px;font-size:19px}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:22px 20px 30px;text-align:center;overflow-wrap:break-word}
+header a{color:#fff}
+.series-title{margin:0 0 10px;color:var(--gold);font-family:system-ui,sans-serif;font-weight:800;font-size:clamp(30px,6vw,54px);line-height:1.1;letter-spacing:.03em;text-wrap:balance;overflow-wrap:break-word}
+.nav{max-width:900px;margin:0 auto 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:15px}
+.nav a{text-decoration:none;opacity:.9;overflow-wrap:break-word}
+.eyebrow{color:var(--gold);font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase;line-height:1.5;overflow-wrap:break-word}
+h1{margin:6px 0 6px;font-size:clamp(26px,4.5vw,42px);line-height:1.15;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+header p{margin:0 auto;max-width:640px;color:#e9e4d6;overflow-wrap:break-word}
+main{max-width:900px;margin:0 auto;padding:28px 18px 40px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:20px;padding:22px 16px 32px}.prev{max-width:420px;width:100%;margin:0 auto}}
+@media(max-width:480px){header{padding:18px 16px 26px}.nav{font-size:14px}.eyebrow{font-size:12px;letter-spacing:.05em}.btn{display:block;text-align:center;margin:6px 0}}
+.prev{background:#fff;border-radius:14px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35);padding:12px;align-self:start;min-width:0}
+.prev img{width:100%;max-width:100%;height:auto;display:block}
+blockquote{margin:0 0 14px;padding:14px 18px;background:#fff;border-left:4px solid var(--gold);border-radius:8px;font-size:19px;overflow-wrap:break-word}
 blockquote cite{display:block;margin-top:6px;font-size:14px;color:var(--muted);font-style:normal}
-ul{padding-left:20px}li{margin-bottom:4px}
-.btn{font-family:system-ui,sans-serif;font-weight:700;font-size:16px;padding:13px 18px;border-radius:999px;text-decoration:none;display:inline-block;margin:6px 8px 6px 0}
-.p{background:var(--gold);color:var(--navy)}.s{border:2px solid var(--navy);color:var(--navy)}
-.more{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:18px}.more h2{margin:0 0 6px;font-size:22px}.more p{color:#e9e4d6;margin:0 0 10px}
+ul{padding-left:20px}
+li{margin-bottom:4px;overflow-wrap:break-word}
+.btn{font-family:system-ui,sans-serif;font-weight:700;font-size:16px;padding:13px 18px;border-radius:999px;text-decoration:none;display:inline-block;margin:6px 8px 6px 0;overflow-wrap:break-word}
+.p{background:var(--gold);color:var(--navy)}
+.s{border:2px solid var(--navy);color:var(--navy)}
+.more{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:18px}
+.more h2{margin:0 0 6px;font-size:22px}
+.more p{color:#e9e4d6;margin:0 0 10px}
 .small{font-family:system-ui,sans-serif;font-size:13px;color:var(--muted)}
-footer{text-align:center;padding:10px 18px 40px;font-family:system-ui,sans-serif;font-size:14px;color:var(--muted)}footer .g{font-family:Georgia,serif;color:var(--navy);font-size:20px}
-.give{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:18px 22px;margin-top:18px}.give h2{margin:0 0 6px;font-size:22px;color:var(--navy)}.give p{margin:0 0 8px}
+footer{text-align:center;padding:10px 18px 40px;font-family:system-ui,sans-serif;font-size:14px;color:var(--muted);max-width:900px;margin:0 auto;overflow-wrap:break-word}
+footer .g{font-family:Georgia,serif;color:var(--navy);font-size:20px}
+.give{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:18px 22px;margin-top:18px}
+.give h2{margin:0 0 6px;font-size:22px;color:var(--navy)}
+.give p{margin:0 0 8px}
+.give .btn{display:block;text-align:center;margin:6px 0}
+.series{max-width:900px;margin:0 auto;padding:0 18px 8px}
+.series h2{margin:0 0 8px;font-size:clamp(24px,3.5vw,30px);line-height:1.2;color:var(--navy);text-wrap:balance;overflow-wrap:break-word}
+.series h3{margin:18px 0 6px;font-size:20px;line-height:1.25;color:var(--navy);text-wrap:balance;overflow-wrap:break-word}
+.series p{overflow-wrap:break-word}
+.next-vol{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 22px;margin:14px 0 20px}
+.next-vol h3{margin:6px 0;font-size:22px}
+.next-eyebrow{margin:0;color:#8a6d1f;font-family:system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;line-height:1.5;overflow-wrap:break-word}
+.schedule-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table.schedule{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+.schedule th,.schedule td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #e8dfc9;overflow-wrap:break-word}
+.schedule th{background:var(--navy);color:#fff;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.schedule td:first-child,.schedule th:first-child{white-space:nowrap;width:72px}
+.schedule tr:last-child td{border-bottom:0}
+@media(max-width:600px){.schedule{font-size:14px}.schedule th,.schedule td{padding:9px 8px}.schedule td:first-child,.schedule th:first-child{width:56px}}
+.paperback{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin:20px 0 8px}
+.paperback p{color:#e9e4d6;margin:0}
 </style>
 <script defer data-domain="wonderfullymadelabs.com" src="https://plausible.io/js/script.tagged-events.js"></script>
 <script>window.plausible = window.plausible || function(){(window.plausible.q = window.plausible.q || []).push(arguments)}</script>
@@ -36,7 +68,7 @@ footer{text-align:center;padding:10px 18px 40px;font-family:system-ui,sans-serif
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Wonderfully Made: Science 101 & The Great Creator", "alternativeHeadline": "Exploring How the World Works—and Standing in Awe of the One Who Made It", "url": "https://wonderfullymadelabs.com/free/science-101/", "isAccessibleForFree": true, "bookFormat": "https://schema.org/EBook", "numberOfPages": 24, "typicalAgeRange": "8-12", "inLanguage": "en", "image": "https://wonderfullymadelabs.com/free/science-101/cover.jpg", "author": {"@type": "Organization", "name": "Wonderfully Made Labs"}, "publisher": {"@type": "Organization", "name": "Wonderfully Made Labs"}}</script>
 </head><body>
 <header><div class="nav"><a href="/">&larr; Wonderfully Made Labs</a><a href="/free/">All free printables</a></div>
-<div class="eyebrow">Free gift for future scientists &middot; Ages 8–12</div><h1>Science 101 &amp; The Great Creator</h1><p>A free 24-page book for young explorers: learn how science really works, and stand in awe of the One who made it all.</p></header>
+<p class="series-title">FREE SCIENCE BOOK Vol 1</p><h1>Science 101 &amp; The Great Creator</h1><div class="eyebrow">Free gift for future scientists &middot; Ages 8–12</div><p>A free 24-page book for young explorers: learn how science really works, and stand in awe of the One who made it all.</p></header>
 <main>
 <div class="prev"><img src="/free/science-101/cover.jpg" alt="Cover of Wonderfully Made: Science 101 and The Great Creator, showing glowing green heart muscle cells under a microscope" width="600" height="900" /></div>
 <div>
@@ -58,5 +90,37 @@ footer{text-align:center;padding:10px 18px 40px;font-family:system-ui,sans-serif
 <div class="more"><h2>More free wonder</h2><p>Bible coloring pages, Advent pages, and Scripture cards that pair true science with God&rsquo;s Word.</p>
 <a class="btn p plausible-event-name=Free+Hub+Click plausible-event-item=science-101-gift" href="/free/?utm_source=wml_site&amp;utm_medium=free_page&amp;utm_content=science-101-gift">See all free printables</a></div>
 </div></main>
-<style>.pagenav{display:flex;gap:12px;flex-wrap:wrap;margin:2.5rem 0 0}.pagenav a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25}.pagenav .pagenav-back{background:#fff;border:1.5px solid #23344a;color:#23344a}.pagenav .pagenav-home{background:#e8b04b;color:#23344a}</style><nav class="pagenav" aria-label="Page navigation"><a class="pagenav-back" data-wml-back href="/free/">&larr; Back</a><a class="pagenav-home" href="https://wonderfullymadelabs.com/">Home</a></nav><script>(function(){var b=document.querySelector('[data-wml-back]');if(!b)return;b.addEventListener('click',function(e){try{var r=document.referrer;if(r&&new URL(r,location.href).origin===location.origin){e.preventDefault();history.back();}}catch(err){}});})();</script><footer><div class="g">To God be the glory.</div>Scripture quoted from the World English Bible Updated (WEBU, public domain). Microscope images from David&rsquo;s 2004 cardiomyocyte research.</footer>
+<section class="series" aria-labelledby="series-heading">
+<h2 id="series-heading">The rest of the series</h2>
+<p>Volume 1 is out now. The next volumes are coming on Monday mornings — here is what is next, and when.</p>
+<div class="next-vol">
+<p class="next-eyebrow">Coming Monday, January 11, 2027 &middot; 9:00 a.m. PT</p>
+<h3>Volume 2 — &ldquo;Your Heart &amp; The River of Life&rdquo;</h3>
+<p>Volume 2, &ldquo;Your Heart &amp; The River of Life,&rdquo; is coming Monday, January 11, 2027 at 9:00 a.m. PT. It is not out yet, and there is no download link yet — check back here on release day.</p>
+</div>
+<h3>Release schedule</h3>
+<p>All releases are Mondays at 9:00 a.m. PT. Each volume is free on this site on its release Monday.</p>
+<div class="schedule-wrap"><table class="schedule">
+<thead><tr><th scope="col">Volume</th><th scope="col">Title</th><th scope="col">Release date</th></tr></thead>
+<tbody>
+<tr><td>Vol 2</td><td>Your Heart &amp; The River of Life</td><td>Monday, January 11, 2027</td></tr>
+<tr><td>Vol 3</td><td>The Guards at the Gate</td><td>Monday, January 18, 2027</td></tr>
+<tr><td>Vol 4</td><td>The Breath He Gave</td><td>Monday, January 25, 2027</td></tr>
+<tr><td>Vol 5</td><td>Written in Every Cell</td><td>Monday, February 1, 2027</td></tr>
+<tr><td>Vol 6</td><td>The Army Within</td><td>Monday, February 8, 2027</td></tr>
+<tr><td>Vol 7</td><td>The Control Tower</td><td>Monday, February 15, 2027</td></tr>
+<tr><td>Vol 8</td><td>Built to Move</td><td>Monday, February 22, 2027</td></tr>
+<tr><td>Vol 9</td><td>Made to See, Made to Hear</td><td>Monday, March 1, 2027</td></tr>
+<tr><td>Vol 10</td><td>Made to Mend</td><td>Monday, March 8, 2027</td></tr>
+<tr><td>Vol 11</td><td>While You Sleep</td><td>Monday, March 15, 2027</td></tr>
+<tr><td>Vol 12</td><td>The Small World He Made</td><td>Monday, March 22, 2027</td></tr>
+<tr><td>Vol 13</td><td>The Inner Kitchen</td><td>Monday, March 29, 2027</td></tr>
+<tr><td>Vol 14</td><td>The Heavens He Made</td><td>Monday, April 5, 2027</td></tr>
+<tr><td>Vol 15</td><td>The Seasons He Set</td><td>Monday, April 12, 2027</td></tr>
+<tr><td>Vol 16</td><td>Ask the Animals</td><td>Monday, April 19, 2027</td></tr>
+</tbody>
+</table></div>
+<div class="paperback"><p>Prefer paper? Any book or resource on this site can be made into a paperback on request — $9.99 to $19.99 depending on length and color. The content itself is always free here; the paperback price covers printing and delivery.</p></div>
+</section>
+<style>.pagenav{display:flex;gap:12px;flex-wrap:wrap;max-width:900px;margin:2.5rem auto 0;padding:0 18px;box-sizing:border-box}.pagenav a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25}.pagenav .pagenav-back{background:#fff;border:1.5px solid #23344a;color:#23344a}.pagenav .pagenav-home{background:#e8b04b;color:#23344a}</style><nav class="pagenav" aria-label="Page navigation"><a class="pagenav-back" data-wml-back href="/free/">&larr; Back</a><a class="pagenav-home" href="https://wonderfullymadelabs.com/">Home</a></nav><script>(function(){var b=document.querySelector('[data-wml-back]');if(!b)return;b.addEventListener('click',function(e){try{var r=document.referrer;if(r&&new URL(r,location.href).origin===location.origin){e.preventDefault();history.back();}}catch(err){}});})();</script><footer><div class="g">To God be the glory.</div>Scripture quoted from the World English Bible Updated (WEBU, public domain). Microscope images from David&rsquo;s 2004 cardiomyocyte research.</footer>
 </body></html>
