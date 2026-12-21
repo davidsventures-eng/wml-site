@@ -14,44 +14,72 @@
 <meta name="twitter:description" content="Wonderfully Made, Volume 2: Your Heart &amp; The River of Life. A free 25-page book for young explorers ages 8-12." />
 <meta name="twitter:image" content="https://wonderfullymadelabs.com/free/science-101/vol-2/cover_front.jpg" /><link rel="icon" href="/assets/favicon-48.png" />
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#2b2b2b;background:#fbf6ea;line-height:1.6}
-.safety{background:#162338;color:#EEF2F7;font-family:Helvetica,Arial,sans-serif;font-size:.86rem;line-height:1.4;padding:8px 16px;text-align:center}
+:root{--navy:#1f2f4f;--gold:#c9a24a;--cream:#fbf6ea;--ink:#2b2b2a;--muted:#5d5a52}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--ink);line-height:1.6}
+.safety{background:#162338;color:#EEF2F7;font-family:system-ui,sans-serif;font-size:14px;line-height:1.4;padding:8px 16px;text-align:center}
 .safety a{color:#fff;font-weight:600}
-header{background:#1f2f4f;color:#f4ecd9;text-align:center;padding:2.2rem 1rem 2.6rem}
-.nav{display:flex;justify-content:space-between;max-width:900px;margin:0 auto 1.2rem;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
-.nav a{color:#f4ecd9;text-decoration:none}
-.series-title{font-family:Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:.06em;color:#c9a24a;font-size:clamp(1.8rem,6vw,3rem);margin:.2rem 0 .6rem}
-.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-family:Helvetica,Arial,sans-serif;font-size:.8rem;color:#c9a24a;margin:0}
-h1{margin:.4rem auto .6rem;max-width:720px;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15}
-header p{max-width:640px;margin:.4rem auto}
-main{display:flex;gap:2.5rem;max-width:900px;margin:2.5rem auto;padding:0 1.2rem;flex-wrap:wrap}
-.prev{flex:0 0 280px}.prev img{width:100%;height:auto;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.col{flex:1 1 320px;min-width:280px}
-blockquote{margin:0 0 1.4rem;font-size:1.2rem;font-style:italic;color:#1f2f4f}
-cite{display:block;margin-top:.5rem;font-size:.95rem;font-style:normal;color:#555}
-ul{padding-left:1.2rem}li{margin:.35rem 0}
-.btn{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-weight:700;text-decoration:none;border-radius:8px;padding:.95rem 1.6rem;margin:.6rem .5rem .4rem 0}
-.p{background:#c9a24a;color:#1f2f4f}.s{border:2px solid #1f2f4f;color:#1f2f4f;padding:.82rem 1.4rem}
-.small{font-family:Helvetica,Arial,sans-serif;font-size:.9rem;color:#555}
-.give{margin-top:2.2rem;border-top:1px solid #e2d5b8;padding-top:1.2rem}
-.more{background:#1f2f4f;color:#f4ecd9;border-radius:12px;padding:1.4rem 1.6rem;margin-top:2rem}
-.more h2{margin-top:0}
-footer{max-width:900px;margin:0 auto;padding:1rem 1.2rem 3rem;font-family:Helvetica,Arial,sans-serif;font-size:.9rem;color:#555}
-.foot{font-weight:700;color:#1f2f4f;margin-bottom:.4rem}
-.series{max-width:900px;margin:0 auto;padding:0 1.2rem 1rem}
-.series .paperback{margin-top:18px;background:#fff;border:1px solid #e6dcc4;border-radius:14px;padding:16px 20px}
-.series .paperback p{margin:0}
-</style></head><body>
+header{background:var(--navy);color:#fff;padding:22px 20px 30px;text-align:center;overflow-wrap:break-word}
+header a{color:#fff}
+.series-title{margin:0 auto 10px;max-width:900px;text-align:center;color:var(--gold);font-family:system-ui,sans-serif;font-weight:800;font-size:clamp(30px,6vw,54px);line-height:1.1;letter-spacing:.03em;text-wrap:balance;overflow-wrap:break-word}
+.nav{max-width:900px;margin:0 auto 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:15px}
+.nav a{text-decoration:none;opacity:.9;overflow-wrap:break-word}
+.eyebrow{color:var(--gold);font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase;line-height:1.5;overflow-wrap:break-word}
+h1{margin:6px 0 6px;font-size:clamp(26px,4.5vw,42px);line-height:1.15;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+header p{margin:0 auto;max-width:640px;color:#e9e4d6;overflow-wrap:break-word}
+main{max-width:900px;margin:0 auto;padding:28px 18px 40px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:20px;padding:20px 16px 32px}.prev{max-width:420px;margin:0 auto}}
+@media(max-width:480px){header{padding:18px 16px 26px}.nav{font-size:14px}.eyebrow{font-size:12px;letter-spacing:.05em}.btn{display:block;text-align:center;margin:6px 0}}
+.prev{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.10);padding:12px;align-self:start;min-width:0}
+.prev img{width:100%;max-width:100%;height:auto;display:block}
+blockquote{margin:0 0 14px;padding:14px 18px;background:#fff;border-left:4px solid var(--gold);border-radius:8px;font-size:19px;overflow-wrap:break-word}
+blockquote cite{display:block;margin-top:6px;font-size:14px;color:var(--muted);font-style:normal}
+ul{padding-left:20px}
+li{margin-bottom:4px;overflow-wrap:break-word}
+.btn{font-family:system-ui,sans-serif;font-weight:700;font-size:16px;padding:13px 18px;border-radius:999px;text-decoration:none;display:inline-block;margin:6px 8px 6px 0;overflow-wrap:break-word}
+.p{background:var(--gold);color:var(--navy)}
+.s{border:2px solid var(--navy);color:var(--navy)}
+.more{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:18px}
+.more h2{margin:0 0 6px;font-size:22px}
+.more p{color:#e9e4d6;margin:0 0 10px}
+.small{font-family:system-ui,sans-serif;font-size:13px;color:var(--muted)}
+footer{text-align:center;padding:10px 18px 40px;font-family:system-ui,sans-serif;font-size:14px;color:var(--muted);max-width:900px;margin:0 auto;overflow-wrap:break-word}
+footer .g{font-family:Georgia,serif;color:var(--navy);font-size:20px}
+.give{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:18px 22px;margin-top:18px}
+.give h2{margin:0 0 6px;font-size:22px}
+.give p{margin:0 0 8px}
+.give .btn{display:block;text-align:center;margin:6px 0}
+.series{max-width:900px;margin:0 auto;padding:0 18px 8px}
+.paperback{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin:20px 0 8px}
+.paperback p{color:#e9e4d6;margin:0}
+</style>
+<script defer data-domain="wonderfullymadelabs.com" src="https://plausible.io/js/script.tagged-events.js"></script>
+<script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Wonderfully Made, Volume 2: Your Heart & The River of Life", "url": "https://wonderfullymadelabs.com/free/science-101/vol-2/", "isAccessibleForFree": true, "bookFormat": "https://schema.org/EBook", "numberOfPages": 25, "typicalAgeRange": "8-12", "inLanguage": "en", "image": "https://wonderfullymadelabs.com/free/science-101/vol-2/cover_front.jpg", "author": {"@type": "Organization", "name": "Wonderfully Made Labs"}, "publisher": {"@type": "Organization", "name": "Wonderfully Made Labs"}}</script>
+</head><body>
 <div class="safety" role="note">If you are in danger or crisis, call <a href="tel:911">911</a>, or call or text <a href="tel:988">988</a> (US) any time, day or night.</div>
 <header><div class="nav"><a href="/">&larr; Wonderfully Made Labs</a><a href="/free/">All free printables</a></div>
 <p class="series-title">FREE SCIENCE BOOK Vol 2</p>
-<p class="eyebrow">Free gift for future scientists &middot; Ages 8-12</p>
 <h1>Volume 2 — Your Heart &amp; The River of Life</h1>
+<div class="eyebrow">Free gift for future scientists &middot; Ages 8-12</div>
 <p>Wonderfully Made, Volume 2: Your Heart &amp; The River of Life — a free 25-page book for young explorers: meet your heart, follow the river of life, and stand in awe of the One who made it all.</p></header>
-<main><div class="prev"><img src="/free/science-101/vol-2/cover_front.jpg" alt="Cover of Wonderfully Made, Volume 2: Your Heart &amp; The River of Life" width="600" height="900" /></div>
-<div class="col"><blockquote>&ldquo;I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.&rdquo;<cite>&mdash; Psalm 139:14 (WEBU)</cite></blockquote>
+<main>
+<div class="prev"><img src="/free/science-101/vol-2/cover_front.jpg" alt="Cover of Wonderfully Made, Volume 2: Your Heart &amp; The River of Life" width="600" height="900" /></div>
+<div>
+<blockquote>&ldquo;I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.&rdquo;<cite>&mdash; Psalm 139:14 (WEBU)</cite></blockquote>
 <p><strong>Inside this free book:</strong></p>
-<ul><li>The Four-Room Pump: meet your heart</li><li>The Spark That Starts Every Beat: your heart&rsquo;s electrical system, with microscope stills from the author&rsquo;s own 2004 heart-cell research</li><li>The River of Life: what blood is made of</li><li>The Great Highway: arteries, veins and capillaries</li><li>Tough Questions &amp; Honest Answers</li><li>Three Kitchen-Table Experiments</li><li>Caring for the Heart God Gave You</li><li>Words to Know: a glossary, plus an explorer notes page</li></ul>
+<ul>
+<li>The Four-Room Pump: meet your heart</li>
+<li>The Spark That Starts Every Beat: your heart&rsquo;s electrical system, with microscope stills from the author&rsquo;s own 2004 heart-cell research</li>
+<li>The River of Life: what blood is made of</li>
+<li>The Great Highway: arteries, veins and capillaries</li>
+<li>Tough Questions &amp; Honest Answers</li>
+<li>Three Kitchen-Table Experiments</li>
+<li>Caring for the Heart God Gave You</li>
+<li>Words to Know: a glossary, plus an explorer notes page</li>
+</ul>
 <a class="btn p plausible-event-name=Free+Download plausible-event-item=science-101-vol-2" href="/free/science-101/vol-2/download/">Download the free book (PDF)</a>
 <p class="small">25-page PDF, 6 &times; 9 in. Free for home, homeschool, church, and classroom use. No sign-up needed. Please share this page rather than the file.</p>
 <div class="give"><h2>Help keep it free</h2><p>This book is our gift, and it will stay free. If it blessed your family or classroom, a gift of any size helps cover printing, hosting, and the next free volume for young scientists.</p>
@@ -61,6 +89,5 @@ footer{max-width:900px;margin:0 auto;padding:1rem 1.2rem 3rem;font-family:Helvet
 </div></main>
 <section class="series"><div class="paperback"><p>Prefer paper? Any book or resource on this site can be made into a paperback on request — $9.99 to $19.99 depending on length and color. The content itself is always free here; the paperback price covers printing and delivery.</p></div></section>
 <style>.pagenav{display:flex;gap:12px;flex-wrap:wrap;max-width:900px;margin:2.5rem auto 0;padding:0 18px;box-sizing:border-box}.pagenav a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25}.pagenav a{background:#fff;border:1.5px solid #23344a;color:#23344a}.pagenav .pagenav-home{background:#e8b04b;color:#23344a}</style><nav class="pagenav" aria-label="Page navigation"><a href="https://wonderfullymadelabs.com/free/science-101/" data-wml-back>&larr; Back</a><a class="pagenav-home" href="https://wonderfullymadelabs.com/">Home</a></nav><script>(function(){var b=document.querySelector('[data-wml-back]');if(!b)return;b.addEventListener('click',function(e){try{var r=document.referrer;if(r&&new URL(r,location.href).origin===location.origin){e.preventDefault();history.back();}}catch(err){}});})();</script>
-<footer><div class="foot">To God be the glory.</div>Scripture quoted from the World English Bible Updated (WEBU, public domain). Microscope images from David&rsquo;s 2004 cardiomyocyte research.</footer>
-<script defer src="/_vercel/insights/script.js"></script>
+<footer><div class="g">To God be the glory.</div>Scripture quoted from the World English Bible Updated (WEBU, public domain). Microscope images from David&rsquo;s 2004 cardiomyocyte research.</footer>
 </body></html>
